@@ -1,2 +1,2 @@
 "# Daftar-Periksa-Persiapan-Kelas" 
-"Aquilla Ramadhani Syachdan, Kyra Zahran Salsabil"
+"# Aquilla Ramadhani Syachdan, Kyra Zahran Salsabil"
