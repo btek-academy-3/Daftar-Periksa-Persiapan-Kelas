@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EAF0E8;
+    color: #3D5145;
+    padding: 35px 16px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 14px;
+    color: #849486;
+}
+
+.checklist-card {
+    background: #FAFCF9;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 18px #536C5615;
+}
+
+.card-header {
+    background: #C3D5BE;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-header h2 {
+    font-size: 17px;
+}
+
+.completed-count {
+    font-size: 13px;
+    color: #526B58;
+    background: #E3EDE0;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+.checklist {
+    padding: 20px 18px;
+    display: grid;
+    gap: 15px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.task-checkbox {
+    width: 17px;
+    height: 17px;
+    accent-color: #6D9273;
+    cursor: pointer;
+}
+
+.task:has(input:checked) span {
+    color: #849486;
+    text-decoration: line-through;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.duplicate-button {
+    background: #D8E6D3;
+    color: #3D5944;
+    margin: 0 18px 18px;
+}
+
+.delete-button {
+    background: #F0E4E1;
+    color: #91665E;
+    margin: 0 0 18px;
+}
+
+#undo-button {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    background: white;
+    color: #526B58;
+    z-index: 10;
+}
+
+#undo-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#notification {
+    text-align: center;
+    font-size: 13px;
+    color: #6C8972;
+    min-height: 20px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 22px 12px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .card-header {
+        padding: 12px 15px;
+    }
+
+    .checklist {
+        padding: 18px 15px;
+    }
+}
