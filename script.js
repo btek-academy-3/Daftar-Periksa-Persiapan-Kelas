@@ -1,4 +1,3 @@
-
 const lists = document.getElementById("lists-container");
 const undoButton = document.getElementById("undo-button");
 const notification = document.getElementById("notification");
