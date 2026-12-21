@@ -3,48 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Daftar Periksa Persiapan Kelas</title>
-
     <link rel="stylesheet" href="style.css">
-
     <script src="script.js" defer></script>
 </head>
-
 <body>
 
+    <button id="undo-button" type="button" disabled>Undo</button>
+
     <main class="container">
+        <header class="header">
+            <h1>Persiapan Kelas</h1>
+            <p>Pastikan semua kebutuhan kelas sudah siap!</p>
+        </header>
 
-        <h1>Persiapan Kelas</h1>
+        <section id="lists-container">
+            <div class="checklist-card" data-list-id="1">
+                <div class="card-header">
+                    <h2>Daftar Persiapan 1</h2>
+                    <p class="completed-count">0 dari 4 selesai</p>
+                </div>
 
-        <p>Pastikan semua kebutuhan kelas sudah siap!</p>
+                <div class="checklist">
+                    <label class="task">
+                        <input type="checkbox" class="task-checkbox">
+                        <span>Cek proyektor</span>
+                    </label>
 
-        <div class="checklist">
+                    <label class="task">
+                        <input type="checkbox" class="task-checkbox">
+                        <span>Rapikan meja</span>
+                    </label>
 
-            <label class="task">
-                <input type="checkbox" class="task-checkbox">
-                <span>Cek proyektor</span>
-            </label>
+                    <label class="task">
+                        <input type="checkbox" class="task-checkbox">
+                        <span>Siapkan kabel</span>
+                    </label>
 
-            <label class="task">
-                <input type="checkbox" class="task-checkbox">
-                <span>Rapikan meja</span>
-            </label>
+                    <label class="task">
+                        <input type="checkbox" class="task-checkbox">
+                        <span>Hapus papan</span>
+                    </label>
+                </div>
 
-            <label class="task">
-                <input type="checkbox" class="task-checkbox">
-                <span>Siapkan kabel</span>
-            </label>
+                <div class="card-actions">
+                    <button class="duplicate-button" type="button">+ Duplikat Daftar</button>
+                    <button class="delete-button" type="button">Hapus Daftar</button>
+                </div>
+            </div>
+        </section>
 
-            <label class="task">
-                <input type="checkbox" class="task-checkbox">
-                <span>Hapus papan</span>
-            </label>
-
-        </div>
-
-        <p id="completed-count">0 dari 4 selesai</p>
-
+        <div id="notification" role="status" aria-live="polite"></div>
     </main>
 
 </body>
